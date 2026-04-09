@@ -82,7 +82,7 @@ export function TableTemplate06(props) {
       {
         console.log("onClickRow executed");
 
-        //pass on the id in the event lifting
+        
         e.rowid = e.currentTarget.dataset.rowid;
         if (props?.onClickHeader) props?.onClickRow(e);
       }
